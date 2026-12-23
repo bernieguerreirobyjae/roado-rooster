@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Roado Rooster</string>
+
+    <string name="app_title">ROADO ROOSTER</string>
+    <string name="splash_subtitle">LAY THE TRAIL. OPEN THE ROAD.</string>
+    <string name="splash_loading">OPENING THE COUNTRYSIDE</string>
+    <string name="splash_disclaimer">18+ &#183; VISUAL STYLE ONLY &#183; NO REAL MONEY</string>
+    <string name="cd_logo">Roado Rooster emblem</string>
+    <string name="cd_countryside">Countryside trail at dawn</string>
+
+    <string name="menu_tagline">MATCH FOUR &#183; LAY LANES &#183; OPEN THE MAP</string>
+    <string name="menu_hint">TAP TWO NEIGHBOURING TILES TO SWAP THEM</string>
+    <string name="menu_disclaimer">18+ &#183; FICTIONAL POINTS ONLY</string>
+    <string name="play">PLAY</string>
+    <string name="map">MAP</string>
+    <string name="rules">RULES</string>
+    <string name="symbols">SYMBOLS</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="state_locked">locked</string>
+    <string name="state_ready">ready</string>
+
+    <string name="stat_section">SECTION</string>
+    <string name="stat_lanes">LANES</string>
+    <string name="stat_best">BEST</string>
+    <string name="stat_moves">MOVES</string>
+    <string name="stat_chain">CHAIN</string>
+    <string name="stat_mud">MUD</string>
+    <string name="stat_dash">CHARGE</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_crossings">CROSSINGS</string>
+    <string name="stat_best_chain">BEST CHAIN</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="value_chain">x%1$d</string>
+    <string name="value_plain">%1$d</string>
+
+    <string name="map_title">COUNTRYSIDE MAP</string>
+    <string name="map_start">START SECTION</string>
+    <string name="map_locked_note">THIS STRETCH IS STILL FENCED OFF</string>
+    <string name="map_locked_hint">OPEN THE PREVIOUS SECTION</string>
+    <string name="map_pick">PICK A STRETCH OF THE TRAIL</string>
+    <string name="map_empty">NO TRAIL OPENED YET &#183; PLAY SECTION ONE</string>
+    <string name="cd_home">MENU</string>
+    <string name="cd_pause">PAUSE</string>
+    <string name="cd_section_sprite">Trail stone</string>
+
+    <string name="goal_ew">EW</string>
+    <string name="goal_ns">NS</string>
+    <string name="goal_cross">CROSS</string>
+    <string name="section_of">SECTION %1$d OF %2$d</string>
+    <string name="game_hint">TAP A TILE, THEN A NEIGHBOUR &#183; FOUR IN A LINE OPENS A LANE</string>
+    <string name="game_stumble">THREE WRONG SWAPS IN A ROW AND THE ROOSTER TRIPS &#183; %1$d/3</string>
+    <string name="game_chain_charge">CHAIN CHARGE</string>
+    <string name="game_reshuffled">TRAIL RESHUFFLED</string>
+    <string name="game_feed_bonus">+2 MOVES</string>
+    <string name="dash">DASH</string>
+
+    <string name="pause_title">TRAIL PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="menu">MENU</string>
+    <string name="close">CLOSE</string>
+
+    <string name="howto_title">HOW THE TRAIL WORKS</string>
+    <string name="howto_step_1">TAP A TILE, THEN TAP A NEIGHBOUR TO SWAP THEM</string>
+    <string name="howto_step_2">FOUR OR MORE OF ONE COLOUR IN A LINE CLEARS THE RUN</string>
+    <string name="howto_step_3">A SIDEWAYS RUN LAYS AN EAST-WEST LANE, AN UPRIGHT RUN LAYS A NORTH-SOUTH LANE</string>
+    <string name="howto_step_4">CLEAR NEXT TO A BARRICADE TO SPLIT IT &#183; THREE WRONG SWAPS IN A ROW AND THE ROOSTER TRIPS</string>
+
+    <string name="result_win">SECTION OPENED</string>
+    <string name="result_moves">OUT OF MOVES</string>
+    <string name="result_stumble">THE ROOSTER TRIPPED</string>
+    <string name="result_dusk">DUSK FELL ON THE TRAIL</string>
+    <string name="result_win_note">THE ROAD TO THE NEXT STRETCH IS OPEN</string>
+    <string name="result_loss_note">THE LANES NEVER JOINED UP</string>
+    <string name="result_new_best">NEW BEST</string>
+    <string name="play_again">PLAY AGAIN</string>
+
+    <string name="sym_clay">&#9733;</string>
+    <string name="sym_sage">&#10003;</string>
+    <string name="sym_wheat">&#183;</string>
+    <string name="sym_slate">&#9829;</string>
+    <string name="sym_plum">&#10007;</string>
+
+    <string name="section_1">HENHOUSE LANE</string>
+    <string name="section_2">MILL CREEK</string>
+    <string name="section_3">ORCHARD BEND</string>
+    <string name="section_4">HAYFIELD CROSS</string>
+    <string name="section_5">WINDMILL RISE</string>
+    <string name="section_6">DAWN RIDGE</string>
+    <string name="flavour_1">A SHORT HOP PAST THE HENHOUSE GATE</string>
+    <string name="flavour_2">THE CREEK SPLITS THE TRAIL IN TWO</string>
+    <string name="flavour_3">MUD CLINGS TO EVERY ORCHARD STONE</string>
+    <string name="flavour_4">THREE BARRICADES GUARD THE HAYFIELD</string>
+    <string name="flavour_5">THE RIDGE WIND SCATTERS THE GRAVEL</string>
+    <string name="flavour_6">THE LAST CLIMB BEFORE THE DAWN RIDGE</string>
+</resources>
